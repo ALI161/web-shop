@@ -25,3 +25,6 @@ def add_tax(price, rate=0.15):
 
 def sort_by_price(products):
     return sorted(products, key=lambda p: p.price)
+
+def format_price(price):
+    return f"{price:,} Toman"

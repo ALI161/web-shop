@@ -34,3 +34,6 @@ def sort_by_price(products):
 
 def format_price(price):
     return f"{price:,} Toman"
+
+def list_names(products):
+    return [p.name for p in products]

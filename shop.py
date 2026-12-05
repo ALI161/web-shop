@@ -40,3 +40,6 @@ def list_names(products):
 
 def count_products(products):
     return len(products)
+
+def total_value(products):
+    return sum(p.price for p in products)
